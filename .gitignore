@@ -1,0 +1,27 @@
+# .NET
+bin/
+obj/
+*.db
+
+# Configuraciones de entorno
+.env
+appsettings.Development.json
+
+# Node.js
+node_modules/
+
+# Archivos del IDE
+.vscode/
+.idea/
+
+# Otros
+wwwroot/
+*.http
+railway.json
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.temp
